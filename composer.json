@@ -1,0 +1,21 @@
+{
+    "name": "night-commit/route",
+    "description": "a php package to make http endpoints",
+    "type": "library",
+    "require-dev": {
+        "phpunit/phpunit": "^12.3"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "NightCommit\\PHP\\Route\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "abdelrhman-saeed",
+            "email": "abdelrhmansaeed001@gmail.com"
+        }
+    ],
+    "require": {}
+}
