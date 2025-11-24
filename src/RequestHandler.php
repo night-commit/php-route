@@ -39,6 +39,8 @@ class RequestHandler
         * - if controller is not delted reread its paths and add them to the route map
         */
 
+        $routeSemgents = [];
+
         $route = RouteMap::matchRoute(
             $routeMap,
             explode("/", trim($_SERVER['REQUEST_URI'], "/")),
