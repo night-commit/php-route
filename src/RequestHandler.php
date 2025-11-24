@@ -41,7 +41,7 @@ class RequestHandler
 
         $route = RouteMap::matchRoute(
             $routeMap,
-            explode("/", trim($_SERVER['PHP_SELF'], "/")),
+            explode("/", trim($_SERVER['REQUEST_URI'], "/")),
             $routeSemgents,
         );
 
