@@ -1,5 +1,5 @@
 {
-    "name": "night-commit/route",
+    "name": "night-commit/php-route",
     "description": "a php package to make http endpoints",
     "type": "library",
     "require-dev": {
